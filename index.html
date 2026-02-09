@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Teddy Day baby💕🧸</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      max-width: 320px;
+      width: 90%;
+    }
+
+    .teddy {
+      font-size: 90px;
+      transition: transform 0.6s ease;
+    }
+
+    .hug {
+      transform: scale(1.2);
+    }
+
+    h2 {
+      color: #ff4d88;
+      margin: 15px 0;
+    }
+
+    button {
+      background: #ff4d88;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #ff3366;
+    }
+
+    .message {
+      display: none;
+      margin-top: 20px;
+      font-size: 16px;
+      color: #444;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div id="teddy" class="teddy">🧸</div>
+
+    <h2 id="title">I sent you a tiny teddy…</h2>
+
+    <button onclick="hugTeddy()">Tap to Hug 🤍</button>
+
+    <div id="msg" class="message">
+      This teddy can’t hug you for real,<br>
+      but my feelings wrap around you every day 💞<br><br>
+      <strong>Happy Teddy Day 🧸❤️</strong>
+    </div>
+  </div>
+
+  <script>
+    function hugTeddy() {
+      document.getElementById("teddy").classList.add("hug");
+      document.getElementById("title").innerText = "Sending you a warm hug 🤗";
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
